@@ -1,0 +1,43 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "倫敦皇家外科醫師學院1820年會員總名錄 / A General List of the Members of the Royal College of Surgeons in London (1820) — Wellcome Collection, London",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "A General List of the Members of the Royal College of Surgeons in London (dated 5 February 1820) was issued by the College, signed by William Stone, Beadle, and printed by Carpenter and Son. The broadside, held by Wellcome Collection (EPH++73:10), lists institutional officers, examiners, curators, professors, orators and honorary members, followed by an alphabetical directory of members with historical addresses and service abbreviations. It also contains administrative notices on prizes, publication and donations. The source supports research on British medical history, surgery as a profession, professional networks, scholarly publishing and historical geography.\n\nThe complete 5922 × 8102 original image is transcribed, including 778 printed member rows across seven roster columns (not a count of unique individuals). Source-linked JSON, diplomatic and search-reading TXT, TEI P5, annotation TSV, citation and quality documentation preserve historical spellings, abbreviations, addresses, uncertainty and the printed word order. Separately sealed source-only AI-assisted region readings were compared and adjudicated against the image. No full human double collation, expert approval or accuracy measurement has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "英國醫學史",
+    "British Medical History",
+    "外科史",
+    "History of Surgery",
+    "醫師名錄",
+    "Medical Directories",
+    "醫療專業",
+    "Medical Profession",
+    "醫學學會",
+    "Medical Societies",
+    "專業網絡",
+    "Professional Networks",
+    "學術出版",
+    "Scholarly Publishing",
+    "歷史地理",
+    "Historical Geography",
+    "倫敦",
+    "London",
+    "十九世紀",
+    "Nineteenth Century",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25133185",
+  "url": "https://doi.org/10.5281/zenodo.25133185"
+}
